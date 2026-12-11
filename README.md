@@ -1,6 +1,6 @@
-# Hi, I'm Yoseph 👋
+# Hi, I'm Yoseph Berhane Gebremedhin 👋
 
-**Founder of [Yoseph Studios](https://www.yoseph.dev) and full-stack developer in Sweden.**
+**Founder of [Afelu](https://afelu.com) and [Yoseph Studios](https://www.yoseph.dev), full-stack developer in Sweden.**
 I build AI products, with a focus on the languages Big Tech leaves behind. My main
 project is **[Afelu](https://afelu.com)**, a free AI companion for **Tigrinya and
 Amharic**, languages spoken by more than 60 million people.
