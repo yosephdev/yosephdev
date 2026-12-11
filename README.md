@@ -27,3 +27,5 @@ Some client and production repositories are private. This profile links to publi
 ## Working together
 
 For web development, e-commerce, AI integration, or nonprofit technology projects, contact **[contact@yoseph.dev](mailto:contact@yoseph.dev)**.
+
+<a href="https://lounge.ai/@yosephdev"><img src="https://lounge.ai/api/badge/yosephdev" alt="Yoseph Berhane on AI Lounge" height="28"></a>
