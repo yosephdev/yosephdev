@@ -41,7 +41,7 @@ partners with language data, and investors who believe in AI for underserved lan
 
 | Product | What it does |
 | --- | --- |
-| [SelamDesk](https://selamdesk.com) | Multilingual AI front desk for immigrant-owned small businesses in Sweden. |
+| [SelamDesk](https://selamdesk.vercel.app) | Multilingual AI front desk for immigrant-owned small businesses in Sweden. |
 | [Klyrform](https://klyrform.com) | Turns PDFs, images and documents into clean structured data (JSON, CSV, Markdown). |
 | [Probe](https://probe.codes) | AI-powered API debugger that explains every response. |
 | [ErrorLog](https://errorlog.dev) | Lightweight customer support for bootstrapped founders. |
